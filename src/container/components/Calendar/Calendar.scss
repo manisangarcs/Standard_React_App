@@ -1,0 +1,65 @@
+.calendarMain{
+    background-color: #f3f6fb;
+    .calendarHeader{
+        .headerRow {
+            h1, i, button{
+                margin : 10px;
+            }
+            .newMeetContainer{
+                justify-content: end;
+                .meetButton{
+                    color: black;
+                    background-color: white;
+                    border: 1px solid #dadada;
+                }
+                .newMeetBtn{
+                    margin : 3px;
+                }
+            }
+        }
+        .calendarSecRow{
+            .monthTraverseContainer{
+                .monthTraverseDiv1{
+                    display: flex;
+                }
+                .monthTraverseDiv2{
+                    .monthTraverseBtn1, .monthTraverseBtn2{
+                        padding: 5px;
+                    }
+                }
+                .monthTraverseDiv3{
+                    .yearSelect{
+                        border: none;
+                    }
+                }
+            }
+            .weekContainer{
+                justify-content: end;
+                .weekSelection{
+                    border:none;
+                }
+            }
+        }
+    }
+    .calendarTable{
+        .mainTable{
+            border: 1px solid;
+            .calendarCell{
+                border: 1.5px solid #e5e5e5;
+                height: 60px;
+            }
+            .meetingSlot{
+                display: flex;
+                background-color: #e8ebfa;
+                .meetingSideBar{
+                    background-color: #6264a7;
+                    width: 1%;
+                }
+                .meetingTitle{
+                    font-weight: bold;
+                }
+            }
+        }
+    }
+}
+

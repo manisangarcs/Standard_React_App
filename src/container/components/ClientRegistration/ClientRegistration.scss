@@ -1,0 +1,37 @@
+.clientRegMain{
+    margin: 60px;
+    padding: 60px;
+    .clientRegContainer{
+        border: 1px solid #B0B0B0;
+        border-radius: 12px;
+        width: 50%;
+        margin: auto;
+        .clientRegHeader{
+            .headerDiv{
+                border-bottom: 1px solid #EBEBEB;
+                .headerText{
+                    font-size: 25px;
+                    font-family: "Times New Roman", Times, serif;
+                    text-align: center;
+                    margin-top: 19px;
+                }
+            }
+        }
+        .clientRegFormContainer{
+            .clientRegForm{
+                padding: 40px 0px;
+                .clientRegFormLabel{
+                    font-size: 20px;
+                    font-family: "Times New Roman", Times, serif;
+                }
+                .clientRegInput{
+                     font-size: 20px;
+                    font-family: "Times New Roman", Times, serif;
+                }
+                .buttonPanel{
+                    justify-content: center;
+                }
+            }
+        }
+    }
+}
